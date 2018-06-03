@@ -1,0 +1,1 @@
+Отличие arrayList от linkedList. Когда применяются.
