@@ -1,3 +1,8 @@
+Гуд статья+задачки по джаве:
+https://habr.com/post/43293/
+http://codingbat.com/java
+http://www.codeabbey.com/index/task_list?sort=id1
+
 Альтернативные курсы по java:
 https://otus.ru/lessons/razrabotchik-java/
 https://stepik.org/course/187/
